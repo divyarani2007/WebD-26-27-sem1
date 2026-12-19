@@ -1,0 +1,90 @@
+<html>
+<head>
+  <title>ShopEase Navbar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+    }
+
+    .navbar {
+      background: #222;
+      color: white;
+      padding: 15px 25px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a,
+    .actions a {
+      color: white;
+      text-decoration: none;
+      font-size: 15px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 15px;
+    }
+
+    .hero {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">ShopEase</div>
+
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Categories</a></li>
+      <li><a href="#">Deals</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <div class="actions">
+      <a href="#">Cart</a>
+      <a href="#">Login</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <h1>Welcome to ShopEase!</h1>
+    <p>Your one-stop destination for all shopping needs.</p>
+  </div>
+
+</body>
+</html>
