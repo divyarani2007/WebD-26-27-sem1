@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Responsive Product Grid</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .card img {
+      max-width: 100%;
+      height: auto;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      margin: 8px 0;
+    }
+
+    .card p {
+      color: #666;
+      font-size: 14px;
+      margin: 6px 0;
+    }
+
+    .price {
+      font-weight: bold;
+      color: #111;
+    }
+
+    
+    @media (max-width: 1024px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+   
+    @media (max-width: 600px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Responsive Product Grid</h2>
+
+  <div class="grid">
+    <div class="card">
+      <img src="https://nobero.com/cdn/shop/files/Sand_6020ff2e-5a70-46d1-8f89-70b963fed120.jpg?v=1774953104" alt="Product 1">
+      <h3>Product 1</h3>
+      <p>High-quality item with great features.</p>
+      <p class="price">&#8377;499</p>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWkIXwYOSwakLfrsJQ27WD4L5J1HSrLASXWvoYV3TjpA&s=10" alt="Product 2">
+      <h3>Product 2</h3>
+      <p>Durable and stylish for daily use.</p>
+      <p class="price">&#8377;799</p>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ8lViL0M7Ebx_EcEIvROOsjgPVKjJXUbXO0yehsnuF01PnxTz0wGhLYQ&s=10" alt="Product 3">
+      <h3>Product 3</h3>
+      <p>Lightweight and comfortable.</p>
+      <p class="price">&#8377;1,299</p>
+    </div>
+
+    <div class="card">
+      <img src="https://salty.co.in/cdn/shop/files/SG0005-BK-BK_white_20_283_29.jpg?v=1776815036&width=1080" alt="Product 4">
+      <h3>Product 4</h3>
+      <p>Trendy design with premium quality.</p>
+      <p class="price">&#8377;999</p>
+    </div>
+  </div>
+
+</body>
+</html>
+     
