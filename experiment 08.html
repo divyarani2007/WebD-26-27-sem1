@@ -1,0 +1,94 @@
+<html lang="en">
+<head>
+  <title>Experiment 8 - Student Profile Cards</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    body {
+      background-color: #f5f6f8;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 24px;
+    }
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      border: 2px solid #111;
+      background-color: #fff;
+      padding: 32px 24px;
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      gap: 28px;
+    }
+    .card {
+      width: 280px;
+      background-color: #ffffff;
+      border-radius: 12px;
+      padding: 28px 20px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .avatar {
+      width: 82px;
+      height: 82px;
+      border-radius: 50%;
+      background-color: #007bff;
+      color: #ffffff;
+      font-size: 24px;
+      font-weight: bold;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+    .card h2 {
+      font-size: 20px;
+      color: #111;
+      margin-bottom: 10px;
+    }
+    .card p {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="avatar">DR</div>
+      <h2>Divya Rani</h2>
+      <p>B.Tech - ELCE</p>
+      <p>Roll No: 21CS1007</p>
+      <p>1st Year</p>
+    </div>
+
+    <div class="card">
+      <div class="avatar">AR</div>
+      <h2>Asha Rani</h2>
+      <p>B.Tech - ELCE</p>
+      <p>Roll No: 21IT1012</p>
+      <p>1st Year</p>
+    </div>
+
+    <div class="card">
+      <div class="avatar">RK</div>
+      <h2>Rohit Kumar</h2>
+      <p>B.Tech - ELCE</p>
+      <p>Roll No: 21EC1009</p>
+      <p>1st Year</p>
+    </div>
+  </div>
+</body>
+</html>
